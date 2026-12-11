@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Leonardo Gomes | Inteligência artificial e automação para empresas</title>
+<meta name="claude:search" content="Portfólio de Leonardo Gomes, que usa inteligência artificial e automação para tirar o trabalho repetitivo das empresas. Tem um chat de IA animado, um mosaico de soluções, abas para cada tecnologia (n8n, Power Automate, Copilot Studio, Claude Cowork, Gemini, MCP, RAG), método de trabalho e contato por WhatsApp. Parecido com um site de consultor de IA.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F5F3FF;--bg2:#EAE6FF;--surface:#FFFFFF;--ink:#1A1650;--muted:#52527A;--line:#D6D0F4;
+  --violet:#6B4BFF;--pink:#E0338F;--amber:#E08A00;--on-violet:#FFFFFF;--glow:rgba(107,75,255,.2);
+  --display:"Sora","Segoe UI",system-ui,sans-serif;--body:"DM Sans","Segoe UI",system-ui,sans-serif;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0F0D30;--bg2:#171449;--surface:#1B1858;--ink:#F1EEFF;--muted:#B8B3E0;--line:#34308A;
+    --violet:#9B84FF;--pink:#FF6FB5;--amber:#FFB534;--on-violet:#0F0D30;--glow:rgba(155,132,255,.25);color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#0F0D30;--bg2:#171449;--surface:#1B1858;--ink:#F1EEFF;--muted:#B8B3E0;--line:#34308A;
+  --violet:#9B84FF;--pink:#FF6FB5;--amber:#FFB534;--on-violet:#0F0D30;--glow:rgba(155,132,255,.25);color-scheme:dark}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:1.05rem;line-height:1.65;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:8px}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+h1,h2,h3{font-family:var(--display);margin:0;line-height:1.2}
+h1{font-size:clamp(2rem,6.4vw,3.7rem);font-weight:800;letter-spacing:-.025em}
+h2{font-size:clamp(1.55rem,4vw,2.4rem);font-weight:800;letter-spacing:-.02em}
+h3{font-size:1.15rem;font-weight:700}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-top:1rem;padding-bottom:1rem;position:relative;z-index:3}
+.brand{font-family:var(--display);font-weight:800;text-decoration:none}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.5rem;border-radius:999px;font-weight:700;text-decoration:none;background:var(--violet);color:var(--on-violet);box-shadow:0 10px 30px var(--glow);transition:transform .2s}
+.btn:hover{transform:translateY(-2px) scale(1.03)}
+.btn.sm{padding:.5rem 1rem;font-size:.92rem}
+.btn.amber{background:var(--amber);color:#1A1650}
+/* hero */
+.hero{position:relative;padding:2rem 0 4.5rem;overflow:hidden}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.5;animation:drift 14s ease-in-out infinite}
+.b1{width:22rem;height:22rem;background:var(--violet);top:-6rem;left:-6rem}
+.b2{width:18rem;height:18rem;background:var(--pink);top:8rem;right:-4rem;animation-delay:-5s;opacity:.35}
+.b3{width:14rem;height:14rem;background:var(--amber);bottom:-4rem;left:35%;animation-delay:-9s;opacity:.3}
+@keyframes drift{50%{transform:translate(40px,30px) scale(1.15)}}
+.hero .wrap{position:relative;z-index:2;display:grid;gap:2.5rem;align-items:center}
+@media (min-width:56rem){.hero .wrap{grid-template-columns:1.15fr .85fr}}
+.grad{background:linear-gradient(90deg,var(--violet),var(--pink),var(--amber));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:200% center}}
+.swap{display:grid;margin-top:.15em}
+.swap span{grid-area:1/1;opacity:0;transform:translateY(.6em);transition:opacity .6s,transform .6s}
+.swap span.on{opacity:1;transform:none}
+.lead{font-size:1.15rem;color:var(--muted);max-width:34rem;margin:1.2rem 0 1.8rem}
+.chat{background:var(--surface);border:1px solid var(--line);border-radius:1.5rem;padding:1.1rem;box-shadow:0 24px 60px var(--glow);display:grid;gap:.6rem;animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+.chat .top{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:.95rem;padding-bottom:.6rem;border-bottom:1px solid var(--line)}
+.dot{width:.7rem;height:.7rem;border-radius:50%;background:#25D366;animation:blink 2s infinite}
+@keyframes blink{50%{opacity:.3}}
+.msg{max-width:88%;padding:.6rem .9rem;border-radius:1rem;font-size:.95rem;line-height:1.45}
+.msg.u{justify-self:end;background:var(--violet);color:var(--on-violet);border-bottom-right-radius:.3rem}
+.msg.a{background:var(--bg2);border-bottom-left-radius:.3rem}
+.msg small{display:block;color:var(--muted);margin-top:.2rem;font-size:.78rem}
+.m1{animation:m1 14s infinite}.m2{animation:m2 14s infinite}.m3{animation:m3 14s infinite}.m4{animation:m4 14s infinite}
+@keyframes m1{0%,3%{opacity:0;transform:translateY(12px)}8%,92%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes m2{0%,18%{opacity:0;transform:translateY(12px)}24%,92%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes m3{0%,42%{opacity:0;transform:translateY(12px)}48%,92%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes m4{0%,60%{opacity:0;transform:translateY(12px)}66%,92%{opacity:1;transform:none}100%{opacity:0}}
+.cap{font-size:.8rem;color:var(--muted);text-align:center;margin-top:.2rem}
+/* seções */
+section{padding:4rem 0}
+.alt{background:var(--bg2)}
+.head{max-width:38rem;margin-bottom:2rem}
+.head p{color:var(--muted);margin:.6rem 0 0}
+/* mosaico */
+.bento{display:grid;gap:1rem;grid-template-columns:1fr}
+@media (min-width:44rem){.bento{grid-template-columns:repeat(6,1fr)}.t1{grid-column:span 4}.t2{grid-column:span 2}.t3{grid-column:span 2}.t4{grid-column:span 4}}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:1.5rem;padding:1.5rem;overflow:hidden;display:grid;gap:1rem;align-content:space-between;min-height:15rem;transition:transform .3s,box-shadow .3s}
+.tile:hover{transform:translateY(-6px);box-shadow:0 20px 44px var(--glow)}
+.tile p{margin:.4rem 0 0;color:var(--muted)}
+.vis{height:6.5rem;position:relative}
+.docv{display:grid;gap:.5rem;position:relative}
+.docv i{display:block;height:.7rem;border-radius:.4rem;background:var(--line)}
+.docv i:nth-child(1){width:90%}.docv i:nth-child(2){width:70%}.docv i:nth-child(3){width:82%}.docv i:nth-child(4){width:55%}
+.docv::after{content:"";position:absolute;left:0;right:0;height:1.6rem;top:0;background:linear-gradient(transparent,var(--glow),var(--violet),var(--glow),transparent);opacity:.7;animation:scan 3s ease-in-out infinite}
+@keyframes scan{0%,100%{transform:translateY(-.4rem)}50%{transform:translateY(4.2rem)}}
+.orb{width:100%;height:100%;display:grid;place-items:center}
+.orb .core{width:2.6rem;height:2.6rem;border-radius:50%;background:var(--violet);position:relative;box-shadow:0 0 30px var(--glow)}
+.orb .ring{position:absolute;width:6rem;height:6rem;border:2px dashed var(--line);border-radius:50%;animation:spin 10s linear infinite}
+.orb .ring b{position:absolute;width:1rem;height:1rem;border-radius:50%;background:var(--pink)}
+.orb .ring b:nth-child(1){top:-.5rem;left:calc(50% - .5rem)}.orb .ring b:nth-child(2){bottom:.6rem;right:-.3rem;background:var(--amber)}.orb .ring b:nth-child(3){bottom:.6rem;left:-.3rem;background:var(--violet)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.bars{display:flex;align-items:flex-end;gap:.6rem;height:100%}
+.bars i{flex:1;border-radius:.5rem .5rem 0 0;background:linear-gradient(var(--violet),var(--pink));animation:grow 4s ease-in-out infinite;transform-origin:bottom}
+.bars i:nth-child(1){height:35%}.bars i:nth-child(2){height:55%;animation-delay:.3s}.bars i:nth-child(3){height:45%;animation-delay:.6s}.bars i:nth-child(4){height:75%;animation-delay:.9s}.bars i:nth-child(5){height:95%;animation-delay:1.2s}
+@keyframes grow{0%{transform:scaleY(.15)}35%,85%{transform:scaleY(1)}100%{transform:scaleY(.15)}}
+.checks{display:grid;gap:.45rem}
+.checks div{display:flex;gap:.6rem;align-items:center;font-weight:500}
+.checks b{width:1.3rem;height:1.3rem;border-radius:.4rem;border:2px solid var(--line);display:grid;place-items:center;font-size:.8rem;animation:tick 6s infinite}
+.checks div:nth-child(2) b{animation-delay:1.2s}.checks div:nth-child(3) b{animation-delay:2.4s}
+@keyframes tick{0%,10%{background:transparent;border-color:var(--line);color:transparent}20%,85%{background:var(--amber);border-color:var(--amber);color:#1A1650}100%{background:transparent;border-color:var(--line);color:transparent}}
+/* abas */
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.tab{font:inherit;font-weight:700;font-size:.95rem;padding:.55rem 1rem;border-radius:999px;border:2px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;transition:all .2s}
+.tab:hover{border-color:var(--violet)}
+.tab[aria-selected="true"]{background:var(--violet);border-color:var(--violet);color:var(--on-violet)}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:1.6rem;padding:1.6rem;display:grid;gap:1.6rem;animation:in .5s}
+@keyframes in{from{opacity:0;transform:translateY(14px)}}
+@media (min-width:52rem){.panel{grid-template-columns:1fr 1fr;padding:2.2rem}}
+.panel h3{font-size:1.6rem}
+.panel .one{font-weight:700;color:var(--violet);margin:.5rem 0}
+.panel p{color:var(--muted);margin:.4rem 0 1rem}
+.panel ul{list-style:none;margin:0;padding:0}
+.panel li{padding-left:1.7rem;position:relative;margin:.5rem 0}
+.panel li::before{content:"✦";position:absolute;left:0;color:var(--amber)}
+.flow{display:grid;gap:.6rem;align-content:center;position:relative;padding-left:1.6rem}
+.flow::before{content:"";position:absolute;left:.55rem;top:.6rem;bottom:.6rem;width:3px;border-radius:2px;background:var(--line)}
+.flow::after{content:"";position:absolute;left:.3rem;top:.6rem;width:.85rem;height:.85rem;border-radius:50%;background:var(--pink);box-shadow:0 0 14px var(--pink);animation:travel 6s ease-in-out infinite}
+@keyframes travel{0%{top:.6rem}100%{top:calc(100% - 1.45rem)}}
+.node{padding:.75rem 1rem;border-radius:.9rem;border:2px solid var(--line);font-weight:700;animation:lit 6s infinite}
+.node:nth-child(2){animation-delay:1.5s}.node:nth-child(3){animation-delay:3s}.node:nth-child(4){animation-delay:4.5s}
+@keyframes lit{0%,28%,100%{border-color:var(--line);background:transparent}5%,22%{border-color:var(--violet);background:var(--glow)}}
+/* método */
+.line{display:grid;gap:1.2rem;list-style:none;padding:0;margin:0;counter-reset:s}
+@media (min-width:48rem){.line{grid-template-columns:repeat(4,1fr);position:relative}.line::before{content:"";position:absolute;top:1.2rem;left:5%;right:5%;height:3px;background:linear-gradient(90deg,var(--violet),var(--pink),var(--amber));border-radius:2px;transform-origin:left;animation:draw 1.6s .2s both}}
+@keyframes draw{from{transform:scaleX(0)}}
+.line li{counter-increment:s;position:relative}
+.line li::before{content:counter(s);display:grid;place-items:center;width:2.4rem;height:2.4rem;border-radius:50%;background:var(--ink);color:var(--bg);font-weight:800;font-family:var(--display);position:relative;z-index:1;margin-bottom:.6rem}
+.line b{font-family:var(--display);display:block}
+.line span{color:var(--muted);font-size:.96rem}
+/* responsabilidade */
+.rsp{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem}
+.rsp span{padding:.55rem 1rem;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-weight:700}
+/* contato */
+.cta{text-align:center;background:linear-gradient(135deg,var(--violet),var(--pink));color:#fff;border-radius:2rem;padding:3.2rem 1.5rem;display:grid;justify-items:center;gap:1.2rem;margin:0 1.25rem}
+.cta h2{color:#fff}
+.cta p{margin:0;max-width:32rem;opacity:.95}
+.cta .btn{background:#fff;color:#1A1650}
+.links{display:flex;gap:1.2rem;flex-wrap:wrap;justify-content:center;font-weight:500}
+footer{padding:2rem 0 6rem;text-align:center;color:var(--muted);font-size:.92rem}
+.fab{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:20;width:3.6rem;height:3.6rem;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.3);animation:ring 2.4s infinite}
+.fab svg{width:1.8rem;height:1.8rem;fill:#fff}
+@keyframes ring{0%{box-shadow:0 0 0 0 rgba(37,211,102,.6)}70%,100%{box-shadow:0 0 0 18px rgba(37,211,102,0)}}
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}html{scroll-behavior:auto}.swap span:first-child{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="#topo">Leonardo Gomes</a>
+  <a class="btn sm" data-wa href="#">WhatsApp</a>
+</div></header>
+
+<main id="topo">
+<div class="hero">
+  <i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i>
+  <div class="wrap">
+    <div>
+      <h1>Eu coloco a IA para <span class="grad">trabalhar</span> no seu negócio e</h1>
+      <h1 class="swap" id="swap" style="margin-top:.1em"><span class="on grad">atender seus clientes</span><span class="grad">ler seus documentos</span><span class="grad">montar seus relatórios</span><span class="grad">organizar sua rotina</span></h1>
+      <p class="lead">Sou Leonardo, especialista em automação e inteligência artificial. Transformo tarefas repetitivas em processos que funcionam sozinhos, com segurança.</p>
+      <a class="btn amber" data-wa href="#">Quero conversar no WhatsApp</a>
+    </div>
+    <div>
+      <div class="chat" aria-label="Exemplo de conversa com um assistente de IA">
+        <div class="top"><span class="dot"></span>Assistente da empresa</div>
+        <div class="msg u m1">Qual é o prazo de reembolso?</div>
+        <div class="msg a m2">Até 7 dias úteis após a aprovação.<small>Fonte: manual-de-trocas.pdf</small></div>
+        <div class="msg u m3">Pode abrir o pedido pra mim?</div>
+        <div class="msg a m4">Pedido aberto e equipe avisada ✓</div>
+      </div>
+      <p class="cap">Exemplo de assistente que respondo e age sozinho</p>
+    </div>
+  </div>
+</div>
+
+<section><div class="wrap">
+  <div class="head rv"><h2>O que muda na sua empresa</h2><p>Quatro tarefas que a IA assume, para a equipe cuidar do que realmente importa.</p></div>
+  <div class="bento">
+    <div class="tile t1 rv"><div class="vis"><div class="docv"><i></i><i></i><i></i><i></i></div></div><div><h3>Lê e entende documentos</h3><p>Contratos, notas e e-mails são resumidos e organizados em segundos.</p></div></div>
+    <div class="tile t2 rv"><div class="vis"><div class="orb"><div class="core"></div><div class="ring" style="position:absolute"><b></b><b></b><b></b></div></div></div><div><h3>Liga seus sistemas</h3><p>Tudo conversa entre si, sem copiar e colar.</p></div></div>
+    <div class="tile t3 rv"><div class="vis"><div class="checks"><div><b>✓</b>Pedido recebido</div><div><b>✓</b>Dados conferidos</div><div><b>✓</b>Cliente avisado</div></div></div><div><h3>Cuida da rotina</h3><p>Tarefas repetidas passam a se fazer sozinhas.</p></div></div>
+    <div class="tile t4 rv"><div class="vis"><div class="bars"><i></i><i></i><i></i><i></i><i></i></div></div><div><h3>Mostra os números</h3><p>Painéis claros para você ver quanto tempo foi economizado e decidir com dados.</p></div></div>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <div class="head rv"><h2>As tecnologias que eu uso</h2><p>Cada uma tem um papel. Toque para ver como funciona e escolho a melhor para o seu caso.</p></div>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div id="panel" role="tabpanel" aria-live="polite"></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="head rv"><h2>Como eu trabalho</h2></div>
+  <ol class="line">
+    <li class="rv"><b>Entendo</b><span>Vejo como o trabalho é feito hoje e onde o tempo se perde.</span></li>
+    <li class="rv"><b>Desenho</b><span>Defino o que a IA faz e o que continua com pessoas.</span></li>
+    <li class="rv"><b>Construo</b><span>Coloco para rodar e testo com dados reais.</span></li>
+    <li class="rv"><b>Melhoro</b><span>Acompanho os resultados e ajusto a cada ciclo.</span></li>
+  </ol>
+  <div class="rv" style="margin-top:3rem"><h3>E tudo com responsabilidade</h3>
+    <div class="rsp"><span>🛡️ Travas de segurança</span><span>⚖️ Ética e sem vieses</span><span>👤 Pessoa no controle</span><span>📋 Gestão de riscos</span></div></div>
+</div></section>
+
+<div class="cta rv">
+  <h2>Qual tarefa você quer parar de fazer à mão?</h2>
+  <p>Conte para mim o que se repete na sua rotina. Eu respondo com um plano simples e um prazo.</p>
+  <a class="btn" data-wa href="#">Chamar no WhatsApp</a>
+  <div class="links"><a href="https://www.linkedin.com/in/leonardo-wendel-delbon-gozzi-gomes" target="_blank" rel="noopener">LinkedIn</a></div>
+</div>
+</main>
+<footer>Desenvolvido por Leonardo Gomes</footer>
+<a class="fab" data-wa href="#" aria-label="Chamar no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 1.8a8.2 8.2 0 1 1-4.2 15.200l-.3-.2-2.900.8.8-2.800-.2-.3A8.200 8.200 0 0 1 12 3.800zM8.800 7.600c-.2 0-.5.100-.7.400-.3.300-1 1-1 2.400s1 2.700 1.100 2.900c.1.200 2 3.100 4.900 4.200 2.400 1 2.900.8 3.400.7.500 0 1.700-.7 1.900-1.400.2-.7.200-1.200.2-1.300-.1-.1-.3-.2-.6-.4l-1.900-.9c-.3-.1-.5-.1-.7.100l-.9 1.100c-.2.200-.3.200-.6.100-.3-.1-1.200-.5-2.300-1.400-.8-.8-1.400-1.700-1.600-2-.2-.3 0-.5.100-.6l.5-.5c.1-.2.200-.3.300-.5.100-.2 0-.4 0-.5l-.9-2.200c-.2-.6-.5-.5-.7-.5z"/></svg></a>
+
+<script>
+document.documentElement.classList.add("js");
+var WA="5511961770247";
+var MSG=encodeURIComponent("Olá, Leonardo! Vi seu site e quero conversar sobre automação com IA.");
+document.querySelectorAll("[data-wa]").forEach(function(a){a.href="https://wa.me/"+WA+"?text="+MSG;a.target="_blank";a.rel="noopener"});
+
+var T=[
+{n:"n8n",t:"Conecta seus aplicativos e faz o trabalho repetitivo sozinho.",d:"Um robô que recebe o pedido, organiza as informações, pede ajuda à IA e avisa a equipe.",b:["Fluxos ligando e-mail, planilhas, CRM e WhatsApp","Partes reaproveitáveis (subworkflows)","Aviso imediato quando algo dá errado"],f:["Pedido chega","Dados organizados","IA decide","Equipe avisada"]},
+{n:"Power Automate",t:"Automação para quem vive no Outlook, Excel e Teams.",d:"Ganhe tempo sem trocar as ferramentas Microsoft que a empresa já usa.",b:["Aprovações automáticas pelo Teams","Arquivos organizados no SharePoint","Relatórios enviados na hora certa"],f:["E-mail recebido","Anexo salvo","Aprovação no Teams","Planilha atualizada"]},
+{n:"Copilot Studio",t:"Assistentes que conversam com sua equipe e seus clientes.",d:"Assistentes que sabem responder sobre a empresa e chamam uma pessoa quando precisa.",b:["Assistente no Teams ou no site","Ligado aos seus documentos","Regras do que pode ou não responder"],f:["Pergunta","Busca nos documentos","Resposta","Humano, se preciso"]},
+{n:"Claude Cowork",t:"Um colega de IA que faz tarefas de escritório.",d:"Você pede em português e a IA trabalha nos seus arquivos, com você acompanhando.",b:["Resumir e organizar documentos","Montar relatórios e planilhas","Criar rotinas para tarefas repetidas"],f:["Você pede","Lê os arquivos","Faz a tarefa","Entrega pronto"]},
+{n:"Gemini",t:"Agentes de IA no mundo Google.",d:"Agentes que leem, entendem e decidem o próximo passo com os modelos do Google.",b:["Classificar e resumir e-mails","Respostas padronizadas e rápidas","Ligação com planilhas e agendas"],f:["Documento entra","Gemini lê","Resume e classifica","Salvo no lugar certo"]},
+{n:"MCP",t:"A tomada universal que liga a IA às suas ferramentas.",d:"Um padrão que deixa a IA usar seus sistemas com permissão. Onde não existe, uso APIs REST.",b:["IA acessando CRM e bancos de dados","Permissões: a IA só vê o que deve","Sistemas diferentes funcionando juntos"],f:["Agente pede","MCP traduz","Sistema responde","Agente continua"]},
+{n:"RAG",t:"Faz a IA responder com base nos seus documentos.",d:"Antes de responder, a IA procura no seu manual e mostra de onde tirou a informação.",b:["Documentos organizados em uma base","Respostas com a fonte indicada","Menos respostas erradas"],f:["Pergunta","Busca no manual","Resposta com fonte","Caso registrado"]}];
+var tabs=document.getElementById("tabs"),panel=document.getElementById("panel");
+function show(i){
+  var x=T[i];
+  Array.prototype.forEach.call(tabs.children,function(b,k){b.setAttribute("aria-selected",k===i)});
+  panel.innerHTML='<div class="panel"><div><h3>'+x.n+'</h3><p class="one">'+x.t+'</p><p>'+x.d+'</p><ul>'+x.b.map(function(y){return"<li>"+y+"</li>"}).join("")+'</ul></div><div class="flow" aria-hidden="true">'+x.f.map(function(y){return'<div class="node">'+y+'</div>'}).join("")+'</div></div>';
+}
+T.forEach(function(x,i){var b=document.createElement("button");b.className="tab";b.type="button";b.setAttribute("role","tab");b.textContent=x.n;b.onclick=function(){show(i)};tabs.appendChild(b)});
+show(0);
+
+var sp=document.querySelectorAll("#swap span"),c=0;
+if(!matchMedia("(prefers-reduced-motion: reduce)").matches){setInterval(function(){sp[c].className="grad";c=(c+1)%sp.length;sp[c].className="on grad"},2800)}
+
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll(".rv").forEach(function(e){io.observe(e)});
+</script>
+</body>
+</html>
